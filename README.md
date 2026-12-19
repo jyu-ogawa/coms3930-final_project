@@ -12,7 +12,7 @@ The wiring is minimal and only requires connecting the ultrasonic sensor pins to
 - Echo to 27
 <img width="713" height="423" alt="sized_schem_final_project" src="https://github.com/user-attachments/assets/a27e7d6f-ac94-43b4-b9fa-3718c2edf603" />
 
-Make sure Processing is using the correct port corresponding to your host ESP32. 
+Make sure Processing is using the correct port corresponding to your host ESP32 and that all the necessary libraries are imported. 
 
 # Code - Design Choices
 To change the text colours for each note on the ESP32 displays:
@@ -51,4 +51,4 @@ To change which notes are played and the change, you have to modify the Arduino 
   noteFreqs.put("DO5",  523.25);
   noteFreqs.put("RE5",  587.33);
   ```
-To change the volume in Processing: ```float volumePerVoice = 0.25; // volume for audio```
+To change the volume in Processing: ```float volumePerVoice = 0.25;```

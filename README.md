@@ -16,6 +16,10 @@ Make sure Processing is using the correct port corresponding to your host ESP32 
 
 The code for ESP-NOW was based on the Lab 3 code given in class and we referenced this [page](https://projecthub.arduino.cc/Aswinth/understanding-how-an-ultrasonic-sensor-works-behind-the-arduino-library-fe00f1) for the ultrasonic sensor usage. 
 
+Design Documentations:
+* [Akito](https://akitoyamauchi.com/courses/creative-embedded-systems/final-project/)
+* [Julia](https://jyu-ogawa.github.io/coms3930/final_project.html)
+
 # Code - Design Choices
 To change the text colours for each note on the ESP32 displays:
 ```c++

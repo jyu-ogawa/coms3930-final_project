@@ -57,3 +57,24 @@ As observable in the code snippets above, the distance ranges for each note are 
 
   
 To change the volume in Processing: ```float volumePerVoice = 0.25;```
+
+# Code Explanation
+For the host board, it is necessary to define the behaviour when it receives information from the sender:
+```c
+void onReceive(const esp_now_recv_info_t *info, const uint8_t *incomingData, int len) {
+  if (len == sizeof(DistancePacket)) {
+    DistancePacket packet;
+    memcpy(&packet, incomingData, sizeof(DistancePacket));
+    latestPeerDistance = packet.distance;
+    newPeerDistance = true;
+  }
+}
+```
+For the sender board, the ESP-NOW communication is sent in loop(), since it has to send the data read from the ultrasonic sensor constantly:
+```c
+DistancePacket packet;
+  packet.distance = distance;
+  // send distance to other esp32 (1)
+  esp_now_send(broadcastAddress, (uint8_t*)&packet, sizeof(packet));
+  ```
+

@@ -75,8 +75,6 @@ void displayLocalNote(long distance) {
   if (matched != nullptr) {
     tft.setTextColor((*matched).colour);
     tft.println((*matched).tftLabel);
-    Serial.print("1:");
-    Serial.println((*matched).serialLabel);
   } else {
     tft.setTextColor(TFT_WHITE);
     tft.println("-");

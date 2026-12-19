@@ -14,6 +14,8 @@ The wiring is minimal and only requires connecting the ultrasonic sensor pins to
 
 Make sure Processing is using the correct port corresponding to your host ESP32 and that all the necessary libraries are imported. 
 
+The code for ESP-NOW was based on the Lab 3 code given in class and we referenced this [page](https://projecthub.arduino.cc/Aswinth/understanding-how-an-ultrasonic-sensor-works-behind-the-arduino-library-fe00f1) for the ultrasonic sensor usage 
+
 # Code - Design Choices
 To change the text colours for each note on the ESP32 displays:
 ```c++
@@ -51,4 +53,7 @@ To change which notes are played and the change, you have to modify the Arduino 
   noteFreqs.put("DO5",  523.25);
   noteFreqs.put("RE5",  587.33);
   ```
+As observable in the code snippets above, the distance ranges for each note are hardcoded and they refer roughly to our convertion from 
+
+  
 To change the volume in Processing: ```float volumePerVoice = 0.25;```

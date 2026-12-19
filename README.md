@@ -8,6 +8,8 @@ The Enclosure.stl corresponds to our custom enclosure for the project. It was in
 The wiring is minimal and only requires connecting the ultrasonic sensor pins to the ESP32. For the Trig and Echo pins, they don't have to be exactly the same as shown below, but they have to be analog pins:
 <img width="713" height="423" alt="sized_schem_final_project" src="https://github.com/user-attachments/assets/a27e7d6f-ac94-43b4-b9fa-3718c2edf603" />
 
+Make sure Processing is using the correct port corresponding to your host ESP32. 
+
 # Code - Design Choices
 To change the text colours for each note on the ESP32 displays:
 ```c++
@@ -30,7 +32,7 @@ To change which notes are played and the change, you have to modify the Arduino 
 * Arduino (both scripts): change the NOTES[] array shown above
 * Processing: change the elements in the HashMap noteFreqs:
 ```c
- noteFreqs.put("SOL3", 196.00);
+  noteFreqs.put("SOL3", 196.00);
   noteFreqs.put("LA3",  220.00);
   noteFreqs.put("SI3",  246.94);
 
@@ -45,4 +47,4 @@ To change which notes are played and the change, you have to modify the Arduino 
   noteFreqs.put("DO5",  523.25);
   noteFreqs.put("RE5",  587.33);
   ```
-
+To change the volume in Processing: ```float volumePerVoice = 0.25; // volume for audio```

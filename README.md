@@ -1,7 +1,4 @@
 # coms3930-final_project
-GitHub Repo for Final Project
-
-
 <img width="720" height="404" alt="Adobe Express - IMG_0012" src="https://github.com/user-attachments/assets/2729cce2-7d4d-4c3c-9704-8cc2523db27c" />
 For the final project, we created an open-ended instrument controlled through hand movement, detected by ultrasonic distance sensors with ESP32s. Each board has its own Arduino sketch depending on its role (sender or host) and they communicate with each other through ESP-NOW. The audio implementation is done through the Processing script, which receives serial communication from the host ESP32 with sensor data from both boards and plays the note based on the hand/object placement in relation to the ultrasonic sensor.  
 

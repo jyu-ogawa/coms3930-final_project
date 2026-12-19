@@ -6,6 +6,10 @@ For the final project, we created an open-ended instrument controlled through ha
 The Enclosure.stl corresponds to our custom enclosure for the project. It was inspired by arcade machines, referencing Taiko-no-Tatsujin from our Module 3 and our initial reference for this project. It was 3D printed using 0.2mm draft quality with tree support and 15% grid pattern infill.
 
 The wiring is minimal and only requires connecting the ultrasonic sensor pins to the ESP32. For the Trig and Echo pins, they don't have to be exactly the same as shown below, but they have to be analog pins:
+- VCC to 5V
+- Gnd to G
+- Trig to 26
+- Echo to 27
 <img width="713" height="423" alt="sized_schem_final_project" src="https://github.com/user-attachments/assets/a27e7d6f-ac94-43b4-b9fa-3718c2edf603" />
 
 Make sure Processing is using the correct port corresponding to your host ESP32. 
